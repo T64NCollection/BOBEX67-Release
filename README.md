@@ -17,7 +17,7 @@ A high-gain guitar distortion effect inspired by the character of the DOD FX69 G
 | Windows x64 | VST3 and standalone | Automated regression tests and manual REAPER / standalone testing passed |
 | macOS Apple Silicon | AUv2 | Automated regression tests and Apple's AU validation passed; independent DAW testing pending |
 
-The initial downloads will be available from [Releases](https://github.com/T64NCollection/BOBEX67-Release/releases) after distribution checks are complete. Intel Mac, macOS VST3 and notarized macOS distribution are not included in this candidate.
+Download **[v0.1.0 RC1](https://github.com/T64NCollection/BOBEX67-Release/releases/tag/v0.1.0-rc1)** from GitHub Releases. Choose the ZIP for your platform; SHA-256 checksums are provided. Intel Mac, macOS VST3 and notarized macOS distribution are not included in this candidate.
 
 Start at low monitoring volume. No amp or cabinet simulation is included. Use an amp/cab simulator after the pedal if desired. The release candidate is unsigned on Windows and ad-hoc signed (not notarized) on macOS.
 
