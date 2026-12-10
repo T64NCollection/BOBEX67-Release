@@ -14,7 +14,7 @@ emulation. See BUILD_INFO.txt in the download for the exact tested milestone.
 - An appropriate audio interface and guitar input for live playing.
   Start monitoring at low volume.
 
-The Windows archive does not include AU, 32-bit or native ARM binaries, amp/cab
+The Windows archive does not include 32-bit or native ARM binaries, amp/cab
 simulation, a runtime installer, third-party NAM captures, or personal guitar
 recordings. The test platform is Windows x64; other machines/hosts are not
 yet independently certified. Binaries are not code-signed.
