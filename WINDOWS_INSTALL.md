@@ -16,11 +16,12 @@ emulation. See BUILD_INFO.txt in the download for the exact tested milestone.
 
 The Windows archive does not include 32-bit or native ARM binaries, amp/cab
 simulation, a runtime installer, third-party NAM captures, or personal guitar
-recordings. The test platform is Windows x64; other hosts have not been independently
-verified. Binaries are not digitally signed. Windows SmartScreen or antivirus
-software may show a warning because the publisher signature cannot be verified.
-Download from the official project release page and use your own judgment;
-you install and run this software at your own risk.
+recordings. The test platform is Windows x64; other hosts have not been
+independently verified.
+
+Cringe is unsigned, so Windows SmartScreen or antivirus software may show a
+warning. Please download it from the official release page and use it at your
+own risk.
 
 ## VST3 installation
 
