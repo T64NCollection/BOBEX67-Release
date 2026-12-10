@@ -5,7 +5,7 @@ See the upstream [license and dependency list](https://github.com/juce-framework
 and [JUCE 8 license terms](https://juce.com/legal/juce-8-licence/).
 
 This folder includes copies of dependency license notices relevant to the
-audio, GUI and VST3 framework components. Third-party software remains
+audio, GUI, VST3 and Audio Unit framework components. Third-party software remains
 subject to its respective license terms. The BOBEX67 source code is not
 included in the public download repository.
 

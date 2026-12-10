@@ -10,17 +10,20 @@ A high-gain guitar distortion effect inspired by the character of the DOD FX69 G
 
 ## Download
 
-**Version 0.1.0 (M020)** — Windows release.
+**Version 0.1.0 (M020)** — Windows and macOS release.
 
 | Platform | Format | Test status |
 | :--- | :--- | :--- |
 | Windows x64 | VST3 and standalone | Automated regression tests and manual REAPER / standalone testing passed |
+| macOS Apple Silicon (macOS 15+) | Audio Unit (AUv2) | Automated tests and Apple AU validation passed; working Mac test reported |
 
-Download **[v0.1.0](https://github.com/T64NCollection/BOBEX67-Release/releases/tag/v0.1.0)** from GitHub Releases. Download the Windows x64 ZIP; a SHA-256 checksum is provided.
+Download **[v0.1.0](https://github.com/T64NCollection/BOBEX67-Release/releases/tag/v0.1.0)** from GitHub Releases. Choose the ZIP for your platform; separate SHA-256 checksum files are provided. Intel Macs and macOS VST3 are not included.
 
 Start at low monitoring volume. No amp or cabinet simulation is included. Use an amp/cab simulator after the pedal if desired.
 
 **Windows note:** Cringe is unsigned, so Windows SmartScreen or antivirus software may show a warning. Please download it from this official release page and use it at your own risk.
+
+**Mac note:** The Audio Unit is not notarized, so macOS may show a warning or block it. See the [short Mac installation guide](MACOS_INSTALL.md).
 
 See [Windows installation](WINDOWS_INSTALL.md). Please report reproducible bugs through [Issues](https://github.com/T64NCollection/BOBEX67-Release/issues), including OS, DAW, version, and steps to reproduce. Do not share personal recordings without permission.
 
@@ -47,7 +50,7 @@ Cringe started with a simple goal: bring back the unapologetically high-gain, ab
 
 The **69B** mode is capture-calibrated, retaining the M016 dynamics and voicing. The **69** mode has its own gain law, post-distortion resonance and circuit-derived tone network informed by the 1993 schematic. We still lack independently verified pedal-only recordings of an original FX69, so this mode is schematic-informed, not a measured reproduction. Neither mode is claimed to be a component-exact or directly hardware-verified emulation.
 
-Automated circuit, tone-network and processor tests passed on Windows. The Windows release has been manually tested in REAPER and standalone, including installation on two Windows computers.
+Automated tests passed on Windows and macOS. The Windows release was manually tested in REAPER and standalone on two Windows computers. The Apple Silicon Audio Unit passed Apple’s automated AU validation, and a working Mac test was reported.
 
 ## Help us out — for science! 🥬
 
