@@ -18,7 +18,9 @@ A high-gain guitar distortion effect inspired by the character of the DOD FX69 G
 
 Download **[v0.1.0 RC1](https://github.com/T64NCollection/BOBEX67-Release/releases/tag/v0.1.0-rc1)** from GitHub Releases. Download the Windows x64 ZIP; a SHA-256 checksum is provided.
 
-Start at low monitoring volume. No amp or cabinet simulation is included. Use an amp/cab simulator after the pedal if desired. The Windows release candidate is unsigned.
+Start at low monitoring volume. No amp or cabinet simulation is included. Use an amp/cab simulator after the pedal if desired.
+
+**Windows security notice:** This build is not digitally signed. Windows SmartScreen or antivirus software may display a warning when you download or run it because Windows cannot verify a publisher signature. A warning alone does not establish whether software is malicious. Download only from this project's official release page, check the provided SHA-256 checksum if desired, and use your own judgment; you install and run this software at your own risk.
 
 See [Windows installation](WINDOWS_INSTALL.md). Please report reproducible bugs through [Issues](https://github.com/T64NCollection/BOBEX67-Release/issues), including OS, DAW, version, and steps to reproduce. Do not share personal recordings without permission.
 
