@@ -1,6 +1,6 @@
-# BOBEX67 Cringe Pedal — Windows x64 release candidate
+# BOBEX67 Cringe Pedal — Windows x64
 
-Release candidate for public evaluation. BOBEX67 is a high-gain
+BOBEX67 is a high-gain
 distortion effect inspired by two DOD Grunge pedal variants. Independent,
 not affiliated with DOD or DigiTech. It is not a directly hardware-verified
 emulation. See BUILD_INFO.txt in the download for the exact tested milestone.
@@ -16,8 +16,11 @@ emulation. See BUILD_INFO.txt in the download for the exact tested milestone.
 
 The Windows archive does not include 32-bit or native ARM binaries, amp/cab
 simulation, a runtime installer, third-party NAM captures, or personal guitar
-recordings. The test platform is Windows x64; other machines/hosts are not
-yet independently certified. Binaries are not code-signed.
+recordings. The test platform is Windows x64; other hosts have not been independently
+verified. Binaries are not digitally signed. Windows SmartScreen or antivirus
+software may show a warning because the publisher signature cannot be verified.
+Download from the official project release page and use your own judgment;
+you install and run this software at your own risk.
 
 ## VST3 installation
 
@@ -29,8 +32,10 @@ yet independently certified. Binaries are not code-signed.
 3. Avoid installing a second copy of the same plug-in in another scanned
    directory. For upgrades, back up the previous bundle outside all scan
    paths and replace it only with the DAW closed.
-4. Launch the DAW, rescan VST3, and insert BOBEX67 Cringe Pedal (vendor BOB)
-   as an audio effect, before an amp/cab simulator if desired.
+4. Launch the DAW and insert BOBEX67 Cringe Pedal (vendor BOB) as an audio
+   effect, before an amp/cab simulator if desired. If it does not appear, use
+   your DAW’s normal scan for new or updated plug-ins. A full cache clear is
+   not normally needed and may trigger a lengthy scan of other plug-ins.
 5. Check the footer against BUILD_INFO.txt. Start with low Loud and low
    monitoring volume. Save your test session before changing versions.
 
@@ -73,4 +78,4 @@ Do not delete unrelated plug-ins or DAW projects.
 
 ## Release status
 
-Windows x64 RC1 (M020) passed automated tests and manual REAPER and standalone checks. This is pre-release software.
+Version 0.1.0 (M020) passed automated tests, manual REAPER and standalone checks, and user installation and REAPER checks on two Windows computers.

@@ -1,6 +1,6 @@
 # BOBEX67 Cringe Pedal
 
-A high-gain guitar distortion effect inspired by the character of the DOD FX69 Grunge, with an original BOB EX-series identity. Independent project; not affiliated with DOD or DigiTech. Free-to-download release candidate; not a circuit-verified emulation.
+A high-gain guitar distortion effect inspired by the character of the DOD FX69 Grunge, with an original BOB EX-series identity. Independent project; not affiliated with DOD or DigiTech. Free-to-download release; not a circuit-verified emulation.
 
 | Original 69 mode | Later 69B mode |
 | :---: | :---: |
@@ -10,13 +10,13 @@ A high-gain guitar distortion effect inspired by the character of the DOD FX69 G
 
 ## Download
 
-**Version 0.1.0 RC1 (M020)** — pre-release evaluation build.
+**Version 0.1.0 (M020)** — Windows release.
 
 | Platform | Format | Test status |
 | :--- | :--- | :--- |
 | Windows x64 | VST3 and standalone | Automated regression tests and manual REAPER / standalone testing passed |
 
-Download **[v0.1.0 RC1](https://github.com/T64NCollection/BOBEX67-Release/releases/tag/v0.1.0-rc1)** from GitHub Releases. Download the Windows x64 ZIP; a SHA-256 checksum is provided.
+Download **[v0.1.0](https://github.com/T64NCollection/BOBEX67-Release/releases/tag/v0.1.0)** from GitHub Releases. Download the Windows x64 ZIP; a SHA-256 checksum is provided.
 
 Start at low monitoring volume. No amp or cabinet simulation is included. Use an amp/cab simulator after the pedal if desired.
 
@@ -47,7 +47,7 @@ Cringe started with a simple goal: bring back the unapologetically high-gain, ab
 
 The **69B** mode is capture-calibrated, retaining the M016 dynamics and voicing. The **69** mode has its own gain law, post-distortion resonance and circuit-derived tone network informed by the 1993 schematic. We still lack independently verified pedal-only recordings of an original FX69, so this mode is schematic-informed, not a measured reproduction. Neither mode is claimed to be a component-exact or directly hardware-verified emulation.
 
-Automated circuit, tone-network and processor tests passed on Windows. The Windows release candidate has been manually tested in REAPER and standalone.
+Automated circuit, tone-network and processor tests passed on Windows. The Windows release has been manually tested in REAPER and standalone, including installation on two Windows computers.
 
 ## Help us out — for science! 🥬
 
